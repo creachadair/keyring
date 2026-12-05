@@ -9,7 +9,7 @@ require (
 	github.com/creachadair/getpass v0.4.0
 	github.com/creachadair/mds v0.32.0
 	github.com/google/go-cmp v0.7.0
-	golang.org/x/crypto v0.59.0
+	golang.org/x/crypto v0.60.0
 )
 
 require (
